@@ -68,7 +68,7 @@ Beau of the Fifth Column puts his fifth-columnness to the test by [talking about
 
 ---
 
-For anyone with the stomach to read it, I published [an English translation of my recent encounter with the Brazilian police](https://rosano.hmm.garden/01f6srp7b67f2pe06bk7dqk9y1).
+For anyone with the stomach to read it, I published [an English translation of my recent encounter with the Brazilian police](https://ref.rosano.ca/01f6srp7b67f2pe06bk7dqk9y1).
 
 ---
 

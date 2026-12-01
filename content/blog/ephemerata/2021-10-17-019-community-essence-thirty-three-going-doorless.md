@@ -46,13 +46,13 @@ If you would like to help me continue creating projects that are public, accessi
 
 # THIRTY-THREE
 
-I started an annual [birthday reflection](https://rosano.hmm.garden/01fhvazke1y4bqfd883c9t9cm5) last week.
+I started an annual [birthday reflection](https://ref.rosano.ca/01fhvazke1y4bqfd883c9t9cm5) last week.
 
 ---
 
 # GOING DOORLESS
 
-I fleshed out some ideas about [apps as public spaces](https://rosano.hmm.garden/01evv3hq1ak4b6ng1jzppx5n2j), with a more detailed vision for how they can become as shareable as most Internet content.
+I fleshed out some ideas about [apps as public spaces](https://ref.rosano.ca/01evv3hq1ak4b6ng1jzppx5n2j), with a more detailed vision for how they can become as shareable as most Internet content.
 
 ---
 

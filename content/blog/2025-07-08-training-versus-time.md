@@ -29,7 +29,7 @@ when it comes to the body, maybe there's more potency to practice Bruce Lee's [s
 
 I'm far from good at this, and as with other aspects of my life, my skills would be deeper if I stuck around and solidified a kind of 'base'.
 
-I do like how this shows an aspect of how I travel to [connect with people rather than tourist attractions](https://utopia.rosano.ca/strolling-across-the-usa-october-2023/), more-so than my [list of cities](https://rosano.hmm.garden/01gp32jrgtec4jbvdw6gr9592h); Mestre Mago told me it shares the idea that capoeira lets you [feel familiar in unfamiliar places](https://strolling.rosano.ca/0174/).
+I do like how this shows an aspect of how I travel to [connect with people rather than tourist attractions](https://utopia.rosano.ca/strolling-across-the-usa-october-2023/), more-so than my [list of cities](https://ref.rosano.ca/01gp32jrgtec4jbvdw6gr9592h); Mestre Mago told me it shares the idea that capoeira lets you [feel familiar in unfamiliar places](https://strolling.rosano.ca/0174/).
 
 I definitely value meeting so many great people, and feel grateful for being welcomed into so many places to be part of the movement, music, and camaraderie.
 

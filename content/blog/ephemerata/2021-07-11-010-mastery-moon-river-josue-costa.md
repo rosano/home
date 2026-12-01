@@ -137,7 +137,7 @@ Imagine walking into a park and seeing a professional Brazilian guitarist sittin
 
 ## Albums
 
-Ilessi’s [_Dama de Espadas_ (2020)](https://www.youtube.com/playlist?list=OLAK5uy%5FkenASSY1wCKDRKXQEkE0lIdwRJ81Y%5F9qw) sounds complex, vital, emotional, and very not-weak-sauce: _Dama de Espadas_ is a bold, rough and sassy blues in Portuguese; _Oração pro Gil_ has onomatopoeic cantations over an African groove; the sort of hard rock vibe in _Vivo ou Morto_ took me by surprise. (via [Jú](https://ju.hmm.garden))
+Ilessi’s [_Dama de Espadas_ (2020)](https://www.youtube.com/playlist?list=OLAK5uy%5FkenASSY1wCKDRKXQEkE0lIdwRJ81Y%5F9qw) sounds complex, vital, emotional, and very not-weak-sauce: _Dama de Espadas_ is a bold, rough and sassy blues in Portuguese; _Oração pro Gil_ has onomatopoeic cantations over an African groove; the sort of hard rock vibe in _Vivo ou Morto_ took me by surprise. (via Jú)
 
 ---
 

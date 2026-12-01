@@ -15,7 +15,7 @@ A counteraction is talking to people outside your bubble. This is easier said th
 * 'to embody the alternative' – you might be the only person someone encounters who thinks a certain way, and they might not ever be exposed to certain ideas or perspectives otherwise.
 * 'to discover common language, shared values' – with practice you develop trust and a larger space in which to connect and exchange.
 
-These approaches treat interactions as a process, not about specific outcomes. Each interaction makes you better for the next one, similar to [fire mindset](https://rosano.hmm.garden/01et2jw0bgq7qjxgavcr0g6hqt).
+These approaches treat interactions as a process, not about specific outcomes. Each interaction makes you better for the next one, similar to [fire mindset](https://ref.rosano.ca/01et2jw0bgq7qjxgavcr0g6hqt).
 
 \[\[Cancelling breaks social fabric, call in over call out.\]\]
 

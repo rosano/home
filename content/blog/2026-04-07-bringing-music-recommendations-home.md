@@ -22,7 +22,7 @@ After bringing home [lyrics](/blog/bringing-lyrics-home/) and [Vibrations](/blog
 
 I'm proud of having found these, written notes, and put them together in a way that's public and shareable. Even better that it's now in a more durable form and offers relatively distraction-free browsing across various music platforms.
 
-They were originally part of my [Ephemerata newsletter](https://rosano.hmm.garden/01f58x4bdpm6530ba58wxjm30w) (2021–2022) and eventually published in a Tumblr blog, but this was either hard to browse as a collection or somehow detached from the rest of my universe. Now that I have a place for everything, it's nicely organized and even has an [RSS feed](/log/type/sound/feed).
+They were originally part of my [Ephemerata newsletter](https://ref.rosano.ca/01f58x4bdpm6530ba58wxjm30w) (2021–2022) and eventually published in a Tumblr blog, but this was either hard to browse as a collection or somehow detached from the rest of my universe. Now that I have a place for everything, it's nicely organized and even has an [RSS feed](/log/type/sound/feed).
 
 Important lesson here that when links break, it's super helpful to have context saved somewhere and not rely on the platform to keep it around for you. For example, [this video](/log/01fq8aas80pbhm8806f1jphhdr/) is currently no longer online, and I haven't tried to replace it yet, but I *easily can* because of the context that was written as part of my post.
 

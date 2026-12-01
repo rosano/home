@@ -60,7 +60,7 @@ Recently, I've linked each klog entry to my quotes and paraphrases (inspired by 
 
 ### skip
 
-I also note books I skip because [that's part of reading too](https://rosano.hmm.garden/01et5dvwp93keqfk30kb4da392) and it provides a useful indicator of what someone with my perspective finds relevant.
+I also note books I skip because [that's part of reading too](https://ref.rosano.ca/01et5dvwp93keqfk30kb4da392) and it provides a useful indicator of what someone with my perspective finds relevant.
 
 <figure>
 

@@ -15,7 +15,7 @@ Examples of _reference_ can include: wikis, git repositories, project documentat
 
 _Discussion_ begins to fade the moment it is published. It can be temporarily revived (bumped) by some kind of activity or update, but this itself is a form of _discussion_ that begins to fade on arrival.
 
-The effect of this 'fading' is that whatever was gained through discourse becomes more difficult to find with time, as newer content takes precedence — the reverse-chronological organization of most technology makes things [designed to disappear](https://rosano.hmm.garden/01etag49zpy2jz472n6zyba998), and **digital systems generally do not remind us that there is a cost to keeping things forever**. [Technology is inconsiderate](https://rosano.hmm.garden/01etwewt0hsf6z5cgm3j1w4409).
+The effect of this 'fading' is that whatever was gained through discourse becomes more difficult to find with time, as newer content takes precedence — the reverse-chronological organization of most technology makes things [designed to disappear](https://ref.rosano.ca/01etag49zpy2jz472n6zyba998), and **digital systems generally do not remind us that there is a cost to keeping things forever**. [Technology is inconsiderate](https://ref.rosano.ca/01etwewt0hsf6z5cgm3j1w4409).
 
 Combat this ephemerality by
 

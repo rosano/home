@@ -26,7 +26,7 @@ Thanks to [Boris Mann](https://bmannconsulting.com) for [becoming a backer](http
 
 # SECULAR CHURCHES
 
-I’ve thought for a while that the modern world needs a secular church, and a recent Interintellect writing challenge (which I ended up [winning](https://twitter.com/TheAnnaGat/status/1475935980142141448)…) prompted me to [document my thoughts](https://rosano.hmm.garden/01fqhhwczcs76rgy4fqestpmdb):
+I’ve thought for a while that the modern world needs a secular church, and a recent Interintellect writing challenge (which I ended up [winning](https://twitter.com/TheAnnaGat/status/1475935980142141448)…) prompted me to [document my thoughts](https://ref.rosano.ca/01fqhhwczcs76rgy4fqestpmdb):
 
 > I tend to describe modern life as ‘fragmented’. Lacking a ‘canonical place’ to create continuity from shared experiences, people rarely collide on a regular basis and end up separated from one another, despite wishing otherwise.  
 >  

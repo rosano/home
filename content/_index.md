@@ -464,7 +464,7 @@ Find more in my [blog](/blog), [vlog](/vlog), and [log](/log).
 
 [![](https://static.rosano.ca/_shared/_OLSKSharedApropos.svg) Info](/about)
 
-[![](https://static.rosano.ca/_shared/_OLSKSharedFeatureBrackets.svg) Wiki](https://rosano.hmm.garden)
+[![](https://static.rosano.ca/_shared/_OLSKSharedFeatureBrackets.svg) Wiki](https://ref.rosano.ca)
 
 [![](https://static.rosano.ca/_shared/_OLSKSharedFeatureBookmarklet.svg) Klog](/klog)
 

@@ -18,7 +18,7 @@ I'm motivated to start a newsletter again, after being out of it for some years,
 
 Currently feels fun to try quarterly (Occasion-al) updates about things I've experienced, published, or encountered; it's inspired by a private one from [Nathan Hewitt](https://hew.tt), as his seems to be about connection and a kind of life and online digest.
 
-From publishing [Ephemerata](https://rosano.hmm.garden/01f58x4bdpm6530ba58wxjm30w), I learned that I enjoyed the sharing, ritual, and weirdness—as did other people—but weekly is too much for me, and maybe monthly too.
+From publishing [Ephemerata](https://ref.rosano.ca/01f58x4bdpm6530ba58wxjm30w), I learned that I enjoyed the sharing, ritual, and weirdness—as did other people—but weekly is too much for me, and maybe monthly too.
 
 My posture has shifted from "I should take as little space as possible because I'm probably not worth your time" to "I'd like to connect regularly with people who like what I'm doing, want more, and expect the unexpected".
 

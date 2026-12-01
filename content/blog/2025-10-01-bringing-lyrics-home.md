@@ -52,7 +52,7 @@ Adding a *topic* to collections lets me combine collections from a certain conte
 
 <roco-divider></roco-divider>
 
-I had tried to do this with my non-chronological [garden](https://rosano.hmm.garden), but it was too much effort to manage pages and ended up crowding other stuff without being easier to find. Reverse chronological order is much more relevant here to me than other ways I've tried, as I often want to revisit newer things first; the order is a helpful reminder of where I got it from and orients me to other details I may have forgotten.
+I had tried to do this with my non-chronological [garden](https://ref.rosano.ca), but it was too much effort to manage pages and ended up crowding other stuff without being easier to find. Reverse chronological order is much more relevant here to me than other ways I've tried, as I often want to revisit newer things first; the order is a helpful reminder of where I got it from and orients me to other details I may have forgotten.
 
 # cool benefits
 

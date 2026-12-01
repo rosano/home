@@ -41,4 +41,4 @@ return this.api.LCHCopyToClipboard(cardsText);
 
 ---
 
-Part of [Cooking with Launchlet](https://rosano.hmm.garden/01f1ghgrgxq5adk0sdck3csghh).
+Part of [Cooking with Launchlet](https://ref.rosano.ca/01f1ghgrgxq5adk0sdck3csghh).

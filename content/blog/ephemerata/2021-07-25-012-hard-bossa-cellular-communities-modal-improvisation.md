@@ -122,7 +122,7 @@ Adrian Younge and Ali Shaheed Muhammad have been recording a series since 2020 c
 
 ---
 
-I posted to my SoundCloud for the first time in a while: [a guitar improvisation](https://soundcloud.com/rosano/improvisation-20210715-08h52) from [Tiny concert for a friend](https://rosano.hmm.garden/01fawxskgm53cqvk1afw6hgmay).
+I posted to my SoundCloud for the first time in a while: [a guitar improvisation](https://soundcloud.com/rosano/improvisation-20210715-08h52) from [Tiny concert for a friend](https://ref.rosano.ca/01fawxskgm53cqvk1afw6hgmay).
 
 ---
 

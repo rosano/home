@@ -25,7 +25,7 @@ Thanks to Mark Segger for [becoming a backer](https://rosano.ca/back) this week 
 
 # WHAT WE WANT
 
-When it isn’t possible to both make money _and_ do something meaningful, I’ve always opted for the latter. In [What we want](https://rosano.hmm.garden/01fsf9z4d1yq29sk00y32w1ynm), I attempt to understand the reason for this:
+When it isn’t possible to both make money _and_ do something meaningful, I’ve always opted for the latter. In [What we want](https://ref.rosano.ca/01fsf9z4d1yq29sk00y32w1ynm), I attempt to understand the reason for this:
 
 > Why is it that when confronted with the choice between ‘popular and profitable’ or ‘esoteric but meaningful’, I always take the hippie route and just do what makes me happy(, man)? Why is my primary motivation generally creative expression or being original, despite coming at the cost of my financial comfort? Is it just my millennial urge to be a unique snowflake? \[continued…\]
 

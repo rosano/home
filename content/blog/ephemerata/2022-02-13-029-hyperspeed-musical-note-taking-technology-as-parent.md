@@ -24,7 +24,7 @@ I’m doing this to stimulate discussion around what I find interesting, and als
 
 # HYPERSPEED
 
-For a few weeks now, I’ve been dedicated to recording and editing the podcast like a fire-breathing dragon (as well as making music for it), which has given me a sense of "using everything I've got". This is a very special moment for me, as it feels I’m coming into a new version of myself previously thought impossible. It’s been amazing to reconnect with music and actually enjoy playing the piano again—I had a glimmer of this with [Tiny concert for a friend](https://rosano.hmm.garden/01fawxskgm53cqvk1afw6hgmay), but various ruptures since that time have forced me to find other ways into this space.
+For a few weeks now, I’ve been dedicated to recording and editing the podcast like a fire-breathing dragon (as well as making music for it), which has given me a sense of "using everything I've got". This is a very special moment for me, as it feels I’m coming into a new version of myself previously thought impossible. It’s been amazing to reconnect with music and actually enjoy playing the piano again—I had a glimmer of this with [Tiny concert for a friend](https://ref.rosano.ca/01fawxskgm53cqvk1afw6hgmay), but various ruptures since that time have forced me to find other ways into this space.
 
 Everything seems focused and fast at the moment. I’m seeking silence to concentrate, and so haven’t listened to much music for the last while. Also suddenly visiting Berlin in March and planning for that… It leaves me overloaded sometimes, but with the best possible things on my plate. Looking forward to so much this year and I wish it to be profound for anyone in need of the boost ⭐ 🌊.
 
@@ -32,7 +32,7 @@ Everything seems focused and fast at the moment. I’m seeking silence to concen
 
 # MUSICAL NOTE-TAKING
 
-I’ve finally started [applying note-taking reflexes to making music](https://rosano.hmm.garden/01fvmvwv1p0te9nh86z4r2h82x):
+I’ve finally started [applying note-taking reflexes to making music](https://ref.rosano.ca/01fvmvwv1p0te9nh86z4r2h82x):
 
 > Since acquiring my first iPhone 3G in 2009, with the ability to record voice memos that can be synced to the computer, I hoped my system would naturally extend to music at some point—it didn’t, until 2022\. \[continued…\]
 
@@ -71,7 +71,7 @@ During our conversation in [Strolling 0002](https://strolling.rosano.ca/0002), m
 
 # APPS DISAPPEARING SOON
 
-[All my iOS apps](https://apps.apple.com/us/developer/rcreativ/id356609408) are currently free and will disappear from the App Store around February 21st, 2022; I described my reasoning in [Why I’m leaving iOS development to go fully web after 12 years](https://rosano.hmm.garden/01fmeehzvr3n9q0rkrnf7y2d5c). Download before they’re gone to avoid eternal regret.
+[All my iOS apps](https://apps.apple.com/us/developer/rcreativ/id356609408) are currently free and will disappear from the App Store around February 21st, 2022; I described my reasoning in [Why I’m leaving iOS development to go fully web after 12 years](https://ref.rosano.ca/01fmeehzvr3n9q0rkrnf7y2d5c). Download before they’re gone to avoid eternal regret.
 
 ---
 

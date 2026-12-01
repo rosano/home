@@ -12,7 +12,7 @@ I’m doing this to stimulate discussion around what I find interesting, and als
 
 # HOME AGAIN
 
-I’m back in Canada after a long moment in Brazil. The journey here was pretty chaotic (see [How my one-way flight home with United cost an extra $4200](https://rosano.hmm.garden/01fet3jqpndfhxksyt1v872w5h)) but now I’m at home, in quarantine, catching up with music and friends. This is a good week to reach out as I would appreciate company.
+I’m back in Canada after a long moment in Brazil. The journey here was pretty chaotic (see [How my one-way flight home with United cost an extra $4200](https://ref.rosano.ca/01fet3jqpndfhxksyt1v872w5h)) but now I’m at home, in quarantine, catching up with music and friends. This is a good week to reach out as I would appreciate company.
 
 ---
 
