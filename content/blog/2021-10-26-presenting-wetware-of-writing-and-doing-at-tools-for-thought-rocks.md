@@ -23,7 +23,7 @@ Video for the event with timestamps and links below. See also the [chat log](htt
 | 00:00 | [Introduction](https://youtu.be/McKXW-bP2HQ?t=00m00s)                                          |                                                                                              |
 | 07:52 | [wetware of writing and doing](https://youtu.be/McKXW-bP2HQ?t=07m52s)                          | [presentation links](https://rosano.ca/wetware)                                              |
 | 08:17 | [doing, creating, producing](https://youtu.be/McKXW-bP2HQ?t=08m17s)                            |                                                                                              |
-| 09:39 | [productivity trinity: capture, organize, purge](https://youtu.be/McKXW-bP2HQ?t=09m39s)        | [Productivity Trinity](https://rosano.hmm.garden/01ett0ax73nhv89tyd5wpn145z)                 |
+| 09:39 | [productivity trinity: capture, organize, purge](https://youtu.be/McKXW-bP2HQ?t=09m39s)        | [Productivity Trinity](https://ref.rosano.ca/01ett0ax73nhv89tyd5wpn145z)                 |
 | 10:47 | [keep going](https://youtu.be/McKXW-bP2HQ?t=10m47s)                                            |                                                                                              |
 | 12:08 | [queues](https://youtu.be/McKXW-bP2HQ?t=12m08s)                                                |                                                                                              |
 | 13:18 | [joybox for audiovisual media](https://youtu.be/McKXW-bP2HQ?t=13m18s)                          | [Joybox](https://joybox.rosano.ca)                                                           |

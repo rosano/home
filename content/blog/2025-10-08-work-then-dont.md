@@ -27,7 +27,7 @@ I think it came about because until 2019 I was regularly spending unlimited hour
 
 <roco-divider></roco-divider>
 
-It's also a riff on my [productivity trinity](https://rosano.hmm.garden/01ett0ax73nhv89tyd5wpn145z) and ['writing without magic'](https://rosano.ca/blog/wetware-of-writing-and-doing/): allow time to work in your favour, enjoy the fruits of resting your mind from intense focus, and diversify ways of being.
+It's also a riff on my [productivity trinity](https://ref.rosano.ca/01ett0ax73nhv89tyd5wpn145z) and ['writing without magic'](https://rosano.ca/blog/wetware-of-writing-and-doing/): allow time to work in your favour, enjoy the fruits of resting your mind from intense focus, and diversify ways of being.
 
 ---
 
@@ -45,7 +45,7 @@ I try to distribute everything into other places where I collect related points,
 
 If there's something time-sensitive there, briefly scan for it and bump it to the top. Otherwise, go through linearly.
 
-If there's something 'nice to have, but not practical right now', I throw it in my [rabbithole list](https://rosano.hmm.garden/01k6z4p5awzpks1ezehxzm554z), where I can be revisit without pressure to 'get it done' or take any decisions.
+If there's something 'nice to have, but not practical right now', I throw it in my [rabbithole list](https://ref.rosano.ca/01k6z4p5awzpks1ezehxzm554z), where I can be revisit without pressure to 'get it done' or take any decisions.
 
 It normally takes me under five to ten minutes to process everything. I mostly don't get too involved in any of the points and just function like a dispatch center putting things in a useful place as efficiently as possible. If something worthwhile takes a minute to complete, I might just do it instead of moving it, but generally I like making deliberate time to focus on specific things and letting the rest accumulate so that [time works for me](Let time work for you).
 

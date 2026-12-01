@@ -24,7 +24,7 @@ I’m doing this to stimulate discussion around what I find interesting, and als
 
 # DATING APPS
 
-Writing about my first experience [using apps to meet people](https://rosano.hmm.garden/01fmkad2j6gtxtx0hhedse2s3k):
+Writing about my first experience [using apps to meet people](https://ref.rosano.ca/01fmkad2j6gtxtx0hhedse2s3k):
 
 > For most of my life, I have not been so open to the idea of using technology to find romantic relationships. Coming from a culturally conservative background, dating itself could only happen under…
 
@@ -38,7 +38,7 @@ Demonstrates that we can construct spaces for community within a context that’
 
 Hosting one’s own ‘Ask me Anything’ reminds me of Pat Metheny’s [Question and Answer](https://www.patmetheny.com/qa/questionViewAll.cfm).
 
-Would be nice to have RSS feeds for each ‘type’ as opposed to for writing only. The list presentation is unfortunately [Designed to disappear](https://rosano.hmm.garden/01etag49zpy2jz472n6zyba998).
+Would be nice to have RSS feeds for each ‘type’ as opposed to for writing only. The list presentation is unfortunately [Designed to disappear](https://ref.rosano.ca/01etag49zpy2jz472n6zyba998).
 
 See the [source code](https://github.com/brianlovin/briOS) for how it’s made.
 

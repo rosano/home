@@ -14,7 +14,7 @@ Thanks to [Andy](https://andymatuschak.org) for contributing [to my Open Collect
 
 # INNER FEEDBACK LOOPS
 
-In preparing to give a tiny concert for a friend this week, I audio recorded myself playing guitar while singing and listened back to it immediately after. I tried to do this at least once per day and ended up with four or five sessions repeating this process with the same set of songs. I wrote about [the transformational experience that resulted](https://rosano.hmm.garden/01fawxsfwn9erqg2c2mz3psycs).
+In preparing to give a tiny concert for a friend this week, I audio recorded myself playing guitar while singing and listened back to it immediately after. I tried to do this at least once per day and ended up with four or five sessions repeating this process with the same set of songs. I wrote about [the transformational experience that resulted](https://ref.rosano.ca/01fawxsfwn9erqg2c2mz3psycs).
 
 ---
 

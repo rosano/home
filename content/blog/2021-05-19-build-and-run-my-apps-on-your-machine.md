@@ -67,15 +67,15 @@ Execute `npm start`. This will:
 
 # Other notes
 
-Avoid making changes before writing tests. See [Testing logic and interfaces](https://rosano.hmm.garden/01f7v3hk3txz5d0v9ms467x8bz).
+Avoid making changes before writing tests. See [Testing logic and interfaces](https://ref.rosano.ca/01f7v3hk3txz5d0v9ms467x8bz).
 
-See [Universal project folder structure](https://rosano.hmm.garden/01f71kp52knc5nnv08qr9kzj3m).
+See [Universal project folder structure](https://ref.rosano.ca/01f71kp52knc5nnv08qr9kzj3m).
 
 Localization files (`i18n.xx.yml`) will not trigger any updates or be visible on reload. For system A: kill the process in your terminal with `Ctrl+c` and execute `npm start` again; if you would like to improve this, make a pull request to [OLSKExpress](https://github.com/olsk/OLSKExpress). For system B: make a change to any `.svelte` file.
 
 ---
 
-Part of [Project workflow](https://rosano.hmm.garden/01f62sb0g9d19tt9d73fvj0n7r).
+Part of [Project workflow](https://ref.rosano.ca/01f62sb0g9d19tt9d73fvj0n7r).
 
 ---
 

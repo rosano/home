@@ -8,7 +8,7 @@ tags:
   - travel
 wiki_id: 01f1wjp6bb4raqdqd4aanb0evn
 ---
-I started working on [Kommit](https://rosano.hmm.garden/01f1qb660m91xyn050bn79dhnz) in [March 2020](https://github.com/kommitapp/kommit/graphs/contributors), and now that it's March 2021 I find myself reflecting on what has happened in the past year.
+I started working on [Kommit](https://ref.rosano.ca/01f1qb660m91xyn050bn79dhnz) in [March 2020](https://github.com/kommitapp/kommit/graphs/contributors), and now that it's March 2021 I find myself reflecting on what has happened in the past year.
 
 The app was conceived as a way to study languages orally rather than visually, hearing words and phrases rather than 'looking at them' on a screen, because to me this more closely represents what happens while speaking. Unlike many previous projects, I didn't stop at personal utility — I also imagined using it to share my accumulated language experience with others. At the same time, I was in Brazil when COVID-19 was starting to have global impacts and taking away my primary income source, so I had an idea to help Brazilians learn English because there is demand. My proposition was as follows:
 

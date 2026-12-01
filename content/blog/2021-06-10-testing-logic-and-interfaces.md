@@ -34,11 +34,11 @@ wiki_id: 01f7v3hk3txz5d0v9ms467x8bz
 
 # Part 1: logic tests (AKA unit tests)
 
-Requires no build system and ideally runs unlimited tests in about one second. See [Modular object structure](https://rosano.hmm.garden/01f7bg7reapxeggv0cp3etxgsa) for syntax.
+Requires no build system and ideally runs unlimited tests in about one second. See [Modular object structure](https://ref.rosano.ca/01f7bg7reapxeggv0cp3etxgsa) for syntax.
 
 # Part 2: interface tests (AKA UI/integration tests)
 
-Requires a server for \[\[System A\]\] and also building process for \[\[System B\]\]. See [Build and run my apps on your machine](https://rosano.hmm.garden/01f62t5yseb053m024v1mczbzy) for setup. Takes more time than logic tests and gets longer with more tests: optimizations welcome. Look for localizing in another video \[\[localizing (tba)\]\].
+Requires a server for \[\[System A\]\] and also building process for \[\[System B\]\]. See [Build and run my apps on your machine](https://ref.rosano.ca/01f62t5yseb053m024v1mczbzy) for setup. Takes more time than logic tests and gets longer with more tests: optimizations welcome. Look for localizing in another video \[\[localizing (tba)\]\].
 
 Technical note: runs [Zombie](https://github.com/assaf/zombie) headless, no concept of CSS or box model, just HTML and JavaScript.
 
@@ -67,7 +67,7 @@ Technical note: runs [Zombie](https://github.com/assaf/zombie) headless, no conc
 
 ---
 
-Part of [Project workflow](https://rosano.hmm.garden/01f62sb0g9d19tt9d73fvj0n7r).
+Part of [Project workflow](https://ref.rosano.ca/01f62sb0g9d19tt9d73fvj0n7r).
 
 ---
 

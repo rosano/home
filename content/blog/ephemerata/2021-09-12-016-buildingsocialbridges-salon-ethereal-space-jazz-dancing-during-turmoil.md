@@ -45,7 +45,7 @@ If you’re enjoying this, consider [contributing to my Open Collective](https:/
 
 # STARTING NEW APPS
 
-I recently recorded [Scaffold an app from scratch](https://rosano.hmm.garden/01ff0er2s74hz51w3pph9rm2ay): a live coding video where an existing app is used as the basis for a new one. You can see the steps I go through each time I have a new project and get an idea of the different aspects involved. This is hopefully the last ‘long video’ and followed by small live coding videos on specific topics.
+I recently recorded [Scaffold an app from scratch](https://ref.rosano.ca/01ff0er2s74hz51w3pph9rm2ay): a live coding video where an existing app is used as the basis for a new one. You can see the steps I go through each time I have a new project and get an idea of the different aspects involved. This is hopefully the last ‘long video’ and followed by small live coding videos on specific topics.
 
 ---
 
