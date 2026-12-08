@@ -13,4 +13,4 @@ categories: ["article"]
 
 > A tailored cover letter is free to produce now; a work sample, a live take-home review, a paired debugging session aren’t. Put your evaluation weight where faking is expensive.
 
-> Ask how they screen, whether a human reads the rejected pile, whether AI enthusiasm is a review criterion, whether engineers still work unassisted. In the EU, [GDPR Article 22](https://stvn.sh/writing/regression-to-the-mean#ref-gdpr-art22) gives you a right to human review of an automated rejection; in New York City, [Local Law 144](https://stvn.sh/writing/regression-to-the-mean#ref-nyc-ll144)requires bias-audit notice
+> Ask how they screen, whether a human reads the rejected pile, whether AI enthusiasm is a review criterion, whether engineers still work unassisted. In the EU, [GDPR Article 22](https://stvn.sh/writing/regression-to-the-mean#ref-gdpr-art22) gives you a right to human review of an automated rejection; in New York City, [Local Law 144](https://stvn.sh/writing/regression-to-the-mean#ref-nyc-ll144) requires bias-audit notice
