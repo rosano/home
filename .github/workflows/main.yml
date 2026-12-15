@@ -2,7 +2,7 @@ name: Publish
 on: [push]
 
 jobs:
-  publish:
+  upload:
     runs-on: ubuntu-latest
     permissions:
       pages: write
@@ -27,4 +27,15 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
-
+        
+  # Deploy the uploaded site (a separate job ensures that the uploaded artifact is available before deploying):
+  deploy:
+    needs: upload
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
