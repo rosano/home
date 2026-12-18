@@ -68,14 +68,14 @@
 <!-- CHAPTERS -->
 {{- if .Params.chapters -}}
 	{{ with resources.Get (path.Join .Page.File.Dir .Slug "chapters.txt") }}
-		<h3>Chapters</h3>
+		<h3 id="chapters">Chapters</h3>
 		<p>{{ .Content | markdownify }}</p>
 	{{ end }}
 {{- end -}}
 
 <!-- EXTENDED -->
 {{- with .Params.extended -}}
-	<h3>Extended</h3>
+	<h3 id="extended">Extended</h3>
 	<iframe src="{{ if .descript_id }}https://share.descript.com/embed/{{ .descript_id }}{{ else if .youtube_id }}https://www.youtube.com/embed/{{ .youtube_id }}{{ end }}" width="100%" height="360" frameborder="0" allowfullscreen></iframe>
 {{- end -}}
 
