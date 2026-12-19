@@ -1,13 +1,17 @@
 ---
-id: mxups1x2
 duration: 0:58
 seconds: 57
-title: Pastinha the artist
 instagram_id: DhI7KVTCw4M
 tiktok_id: "7721076730638748936"
-date: 2026-12-19T18:03:06.000Z
+lyrics: berlin-2026/pastinha-o-artista
+date: 2026-12-19T18:07:49.157Z
+title: Pastinha the artist
+summary: Humility to write, make books and manuscripts.
 slug: mxups1x2
-summary: '"humility to write, make books and manuscripts"'
 youtube_id: nAaoGUmd7VE
 facebook_id: "1186928523932651"
+tags:
+  - in Portuguese
+  - capoeira
 ---
+

@@ -11,7 +11,7 @@ mastodon_id: "116583163615665760"
 twitter_id: "2055558350163546389"
 linkedin_id: ugcPost:7461325148827324417
 date: 2026-05-16T08:08:06.277Z
-title: doutora Vandana Shiva
+title: doctor Vandana Shiva
 summary: '"people without school who know the language of nature"'
 slug: mp81970e
 youtube_id: EUCvM1N5gjU
