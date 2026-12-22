@@ -1,0 +1,69 @@
+{{ $dir := "content-sources/lyrics" }}
+{{ range readDir (path.Join (default "" site.Params._contentAdapterPrefix) $dir) }}
+  {{ $filename := .Name }}
+  
+  {{ if in (slice "." "_") (substr $filename 0 1) }}
+    {{ continue }}
+  {{ end }}
+
+  {{ $doc := partial "func/lyrics-doc" (readFile (path.Join $dir $filename)) }}
+  {{ $_params := index $doc "params" }}
+
+  {{ $collectionSlug := default (path.BaseName $filename) (index $_params "slug") }}
+  {{ $slugState := dict "used" slice }}
+
+  {{ range $i, $v := split (index $doc "body") "\n# " }}
+    {{ $params := merge $_params (dict) }}
+
+    {{ $content := strings.TrimSpace $v }}
+
+    {{ if eq $content "" }}
+      {{ continue }}
+    {{ end }}
+    
+    {{ $lines := split $content "\n" }}
+    {{ $title := index $lines 0 }}
+
+    {{ $slugState = merge $slugState (dict
+      "slug" (delimit (complement (slice "") (split ($title | anchorize) "-")) "-")
+    ) }}
+    {{ $slugState = partial "func/slug-unique" $slugState }}
+
+    {{ $content = strings.TrimSpace (delimit (after 1 $lines) "\n") }}
+    {{ $lines = split $content "\n" }}
+
+    {{ if (strings.Contains (index $lines 0) "theme:") }}
+      {{ $params = merge $params (dict
+        "lyrics_theme" (apply (split (replace (index $lines 0) "theme:" "") ",") "strings.TrimSpace" ".")
+      ) }}
+      {{ $content = strings.TrimSpace (delimit (after 1 $lines) "\n") }}
+    {{ end }}
+    
+    {{ $params = merge $params (dict
+      "filename" $filename
+      "extra" ""
+    ) }}
+    
+    {{ $headingMatch := (index (findRE `\n(##.+)` $content) 0) }}
+    {{ if $headingMatch }}
+      {{ $parts := split $content $headingMatch }}
+      {{ $extra := strings.TrimSpace (print $headingMatch (index $parts 1)) }}
+      {{ $content = index $parts 0 }}
+      
+      {{ $params = merge $params (dict
+        "extra" (replace $extra "## " "#### ")
+      ) }}
+    {{ end }}
+
+    {{ $.AddPage (dict
+      "content" (dict "mediaType" "text/markdown" "value" (strings.TrimSpace $content))
+      "title" $title
+      "kind" "page"
+      "slug" (index $slugState "slug")
+      "params" $params
+      "weight" (math.Sum $i 1)
+      "path" (print $collectionSlug "/" (index $slugState "slug"))
+      "build" (dict "list" "local")
+    ) }}
+  {{ end }}
+{{ end }}

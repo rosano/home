@@ -1,0 +1,82 @@
+<div class="post">
+
+<!-- TITLE -->
+{{- if .Title -}}
+	<h3 class="title sticky"><a href="{{ .RelPermalink }}" {{ if not (.Scratch.Get "kScopeList") }}data-pagefind-meta="title"{{ end }}>{{ .Title }}</a></h3>
+{{- end -}}
+
+<!-- CONTENT -->
+<blockquote class="lyrics" {{ if not (.Scratch.Get "kScopeList") }}data-pagefind-body{{ end }}>
+{{- .Content -}}
+</blockquote>
+
+<!-- EXTRA -->
+{{ if .Params.extra }}
+	{{- .Params.extra | markdownify | safeHTML -}}
+{{ end }}
+
+<!-- VIBRATIONS -->
+{{ with where ((site.GetPage "vlog/vibrations").Pages) "Params.lyrics" "like" .Slug }}
+	<div class="video-list">
+		{{ range . }}
+			{{ partial "video-preview" . }}
+		{{ end }}	
+	</div>
+{{ end }}
+
+{{ if not (.Scratch.Get "kScopeList") }}
+	<p><small>Part of 
+	<!-- TOPIC -->
+	{{- with .GetTerms "lyrics_topic" -}}
+	{{ range $index, $element := . -}}
+		{{- if $index }}, {{ end }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>
+	{{- end -}}
+	{{- end }}
+
+	in
+
+	<!-- COLLECTION -->
+	{{- range (.GetTerms "lyrics_collection") -}}
+		<a href="{{ .RelPermalink }}">{{ .Title }}</a>
+	{{- end -}}
+	.</small></p>
+{{ end }}
+
+<p>
+<!-- THEME -->
+{{- with .GetTerms "lyrics_theme" -}}
+	<small>themes: {{ range $index, $element := . -}}
+		{{- if $index }}, {{ end }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>
+	{{- end -}}.
+	</small>
+{{ end }}
+</p>
+
+{{ if not (.Scratch.Get "kScopeList") }}
+	<hr>
+	<small class="metadata">
+		{{ if site.Params.sourcePrefix }}
+			<span>
+				<a href="{{ site.Params.sourcePrefix }}{{ print "/content-sources/lyrics/" .Params.filename }}">Source</a>
+			</span>
+		{{ end }}
+
+		<span>
+			{{ range $i, $v := slice
+				(dict
+					"title" "Search YouTube"
+					"prefix" "https://www.youtube.com/results?search_query="
+					"data" .Title
+				)
+				(dict
+					"title" "Translate via DeepL"
+					"prefix" "https://www.deepl.com/en/translator#en/en-us/"
+					"data" (.RawContent | transform.Plainify  | safeURL)
+				) }}
+				<a href="{{ .prefix }}{{ .data }}">{{ .title }}</a>{{ if not $i }}, {{ end }}
+			{{ end }}
+		</span>
+	</small>
+{{ end }}
+
+</div>

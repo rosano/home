@@ -1,0 +1,5 @@
+---
+title: Lyrics
+outputs:
+- html
+---

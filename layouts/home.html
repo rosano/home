@@ -1,0 +1,20 @@
+{{ define "main" }}
+{{ if .Content }}
+  {{ .Content }}
+{{ else }}
+  <ul>
+  	{{ range site.Sections }}
+  		<li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a></li>
+  	{{ end }}
+  </ul>
+
+  {{ if site.Params._showTemporary }}
+  	<div class="post notification">
+  		<p>This page is temporary.</p>
+
+  		<p><a href="https://rosano.ca">Return to rosano.ca</a></p>
+  	</div>
+  {{ end }}
+{{ end }}
+
+{{ end }}

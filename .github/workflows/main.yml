@@ -1,0 +1,30 @@
+name: Deploy
+
+on: [push]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: deploy
+    steps:
+      - uses: actions/checkout@v4
+      - uses: peaceiris/actions-hugo@v2
+        with:
+          hugo-version: '0.148.2'
+          extended: true
+
+      - name: Load departures
+        run: curl -fsSL "${{ secrets.DEPARTURES_URL }}" -o assets/departures.csv
+
+      - name: Build
+        run: hugo
+      
+      - name: Index
+        run: npx -y pagefind --site public
+      
+      - name: Install surfer
+        run: npm -g install @cloudron/surfer
+
+      - name: Upload
+        run: surfer deploy public --server "${{ secrets.SURFER_HOST }}" --username "${{ secrets.SURFER_USER }}" --password "${{ secrets.SURFER_TOKEN }}" --site-name "${{ secrets.SURFER_SITE }}"
+

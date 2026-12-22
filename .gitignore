@@ -1,0 +1,19 @@
+# NODE
+node_modules
+package-lock.json
+
+# BUILD
+**/__*/*
+.hugo_build.lock
+public
+resources
+
+# OS
+**/*.DS_Store
+
+# LOCAL
+.env*
+!.env-sample
+
+# ASSETS
+assets/departures.csv

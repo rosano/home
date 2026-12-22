@@ -1,0 +1,3 @@
+{{- range site.Store.Get "kDepartures" | last 1 }}
+  {{- index . "place" }}, {{ index . "country" }} {{ partial "flag-emoji.html" (index . "countrycode") }}
+{{ end -}}

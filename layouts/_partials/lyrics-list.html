@@ -1,0 +1,5 @@
+{{ range (where .Pages "Kind" "ne" "term") }}
+	{{ .Scratch.Set "kScopeList" "true" }}
+	{{ partial "lyrics-single.html" . }}
+	{{ .Scratch.Delete "kScopeList" }}
+{{ end }}

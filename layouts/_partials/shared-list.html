@@ -1,0 +1,28 @@
+{{ $isDay := (and (eq .Kind "term") (eq .Data.Singular "timeline_day")) }}
+{{ $isWith := (and (eq .Kind "term") (eq .Data.Singular "with")) }}
+
+<div>
+{{ range .Paginator.Pages.GroupByParam "timeline_day" "desc" }}
+	{{ $browseDay := .Key }}
+
+	{{ if not $isDay }}
+		{{ with (index ((index .Pages 0).GetTerms "timeline_day") 0) }}
+		  <h3 class="sticky"><a href="{{ .Page.RelPermalink }}">{{ time.Format "Monday, January 2, 2006" (time.AsTime (replace $browseDay "/" "-")) }}</a></h3>
+		{{ end }}
+	{{ end }}
+
+	<article>
+		{{ range .Pages.ByDate.Reverse }}
+			{{ .Scratch.Set "kScopeList" "true" }}
+			{{ if .Params.isContent }}
+				{{ .Scratch.Set "kIsWith" $isWith }}
+				{{ partial "shared-single-notification.html" . }}
+				{{ .Scratch.Delete "kIsWith" }}
+			{{ else }}
+				{{ partial "shared-single.html" . }}
+			{{ end }}
+			{{ .Scratch.Delete "kScopeList" }}
+		{{ end }}
+	</article>
+{{ end }}
+</div>

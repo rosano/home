@@ -1,0 +1,110 @@
+{{- $isRSS := .Scratch.Get "kScopeRSS" -}}
+{{- $isList := .Scratch.Get "kScopeList" -}}
+
+<div class="post"{{ if (not $isList) }} data-pagefind-body{{ end }}>
+
+{{- $dataLink := "" -}}
+{{- if .Params.link }}{{ $dataLink = .Params.link }}{{ end -}}
+{{- if .Params.youtube_id }}{{ $dataLink = print "https://youtu.be/" .Params.youtube_id }}{{ end -}}
+
+{{- if not $isRSS -}}
+	{{- with $dataLink -}}
+		<div class="embed" data-link="{{ . }}"></div>
+	{{- end -}}
+{{- end }}
+
+<!-- FEATURE IMAGE -->
+{{- if .Params.feature_image -}}
+	<p class="feature-image">{{ print "![](" .Params.feature_image ")" | markdownify | safeHTML }}</p>
+{{- end -}}
+
+<!-- TITLE -->
+{{- if and (not $isRSS) .Title (ne .Layout "single") -}}
+	<h3 class="title"><a href="{{ .RelPermalink }}" data-pagefind-meta="title">{{ .Title }}</a></h3>
+{{- end -}}
+
+<!-- NUGGET -->
+{{- if .Params.Summary -}}
+	<nugget>{{ .Summary | markdownify | safeHTML }}</nugget>
+	{{- if $isRSS -}}<hr>{{- end }}
+{{- end -}}
+
+<!-- WITH -->
+{{- with .GetTerms "with" -}}
+<p><small>With {{ range $index, $element := . -}}
+	{{- if $index }}, {{ end }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>
+{{- end }}.
+</small></p>
+{{- end }}
+
+<!-- CONTENT -->
+{{ if $isList -}}<div class="content">{{- else -}}<article class="content">{{- end }}
+{{- $Content := .Content -}}
+
+{{- /* 
+//   via https://discourse.gohugo.io/t/making-replacere-substitutions-lowercase-for-an-implementation-of-wikilinks/35793/2
+*/ -}}
+{{- range (findRE `\[{2}(?U:.+)\]{2}` $Content) -}}
+  {{- $title := trim . "[ ]" -}}
+  {{- $match := index (where site.Pages "Title" $title) 0 -}}
+  {{ if $match }}
+  	{{- $link := printf `<a href="%s">%s</a>` $match.RelPermalink $title -}}
+  	{{- $Content = replace $Content . $link 1 -}}
+  {{ end }}
+{{- end -}}
+
+{{- $linkRE := `\[(.+)\]\((.+)\)` -}}
+{{- range (findRE $linkRE $Content) -}}
+  {{- $text := replaceRE $linkRE "$1" . -}}
+  {{- $match := index (where site.Pages "Title" (replaceRE $linkRE "$2" .)) 0 -}}
+  {{ if $match }}
+  	{{- $link := printf `<a href="%s">%s</a>` $match.RelPermalink $text -}}
+  	{{- $Content = replace $Content . $link 1 -}}
+  {{ end }}
+{{- end -}}
+
+{{- $Content | safeHTML -}}
+
+<!-- CHAPTERS -->
+{{- if .Params.chapters -}}
+	{{ with resources.Get (path.Join .Page.File.Dir .Slug "chapters.txt") }}
+		<h3 id="chapters">Chapters</h3>
+		<p>{{ .Content | markdownify }}</p>
+	{{ end }}
+{{- end -}}
+
+<!-- EXTENDED -->
+{{- with .Params.extended -}}
+	<h3 id="extended">Extended</h3>
+	<iframe src="{{ if .descript_id }}https://share.descript.com/embed/{{ .descript_id }}{{ else if .youtube_id }}https://www.youtube.com/embed/{{ .youtube_id }}{{ end }}" width="100%" height="360" frameborder="0" allowfullscreen></iframe>
+{{- end -}}
+
+<!-- PATRONS -->
+{{- if eq .CurrentSection.Title "Strolling" -}}
+<p><small>(P.S. If you appreciate these and want more, consider <a href="/patrons">becoming a patron</a>.)</small></p>
+{{- end -}}
+
+<!-- RELATED -->
+{{- if .Params.related -}}
+	<hr>
+	<p><small>{{ .Params.related | markdownify | safeHTML }}</small></p>
+	<hr>
+{{- end -}}
+
+{{- if $isList }}</div>{{ else }}</article>{{ end -}}
+
+<!-- LYRICS -->
+{{- if not $isList -}}
+	{{- if .Params.lyrics -}}
+		{{- with site.GetPage (print "lyrics/" .Params.lyrics) -}}
+			<h4><a href="{{ .RelPermalink }}">lyrics</a></h4>
+		  <blockquote class="lyrics" data-pagefind-ignore>
+		  {{- .Content -}}
+		  </blockquote>
+		{{- end -}}
+	{{- end -}}
+{{- end }}
+
+{{- partial "shared-meta.html" . -}}
+
+</div>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+{{ if (and (eq hugo.Environment "production") site.Params.touchURL) }}
+	<link rel="icon" href="{{ site.Params.touchURL }}" type="image/png">
+{{ end }}
+
+{{- $section := cond (in (slice "timeline" "timeline_year" "timeline_month" "timeline_day" "categories" "tags" "series" "place" "country" "with") .Section) "timeline" (cond (in (slice "lyrics_collection" "lyrics_topic" "lyrics_theme") .Section) "lyrics" .Section) -}}
+
+{{- .Scratch.Set "kSemanticSection" $section -}}
+{{- .Scratch.Set "kIsHeadTitle" "true" -}}
+<title>{{- partial "page-title.html" . -}}</title>
+{{- if .Params.summary }}
+<meta name="description" content="{{ .Summary }}" />
+{{ end }}
+
+{{- range .AlternativeOutputFormats -}}
+  <link rel="{{ .Rel }}" type="{{ .MediaType.Type }}" href="{{ .RelPermalink | safeURL }}" title="{{- partial "page-title.html" page -}}">
+{{ end -}}
+{{- .Scratch.Delete "kIsHeadTitle" -}}
+
+{{- range $k, $v := site.Params.RSSFeedURLs }}
+	<link rel="alternate" type="application/rss+xml" href="{{ $v }}" title="{{ $k }}">
+{{ end }}
+
+{{- $options := (dict "outputStyle" "compressed" "enableSourceMap" true) -}}
+{{- $style := slice (resources.Get "css/normalize.css/normalize.css") (resources.Get "css/ui-style.css") (resources.Get "css/style.css") | resources.Concat "css/bundle.css" | css.Sass $options -}}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}" />
+
+{{ $js := slice (resources.Get "js/OLSKEmbed/main.js") (resources.Get "js/OLSKDOM/main.js") (resources.Get "js/embed.js") | resources.Concat "js/bundle.js" -}}
+<script src="{{ $js.RelPermalink }}"></script>
+
+{{ if (and (eq hugo.Environment "production") site.Params._bannerScriptURL) }}
+	<script src="{{ site.Params._bannerScriptURL }}"></script>
+{{ end }}
+
+{{ partial "opengraph.html" . }}
+
+{{ if eq .Section "patrons" }}
+	<base target="_parent">
+{{ end }}
+
+</head>
+
+<body class="{{ cond .IsHome "home" $section }}{{ cond (eq .Kind "page") " single" "" }}{{ with .Section }} {{ . }}{{ end }}">
+
+<header>
+	<h2>
+		{{ if (and (eq hugo.Environment "production") site.Params.logoURL) }}
+			<a aria-hidden="true" href="{{ site.Home.RelPermalink }}">
+				<img src="{{ site.Params.logoURL }}" />
+			</a>
+		{{ end }}
+		
+		<a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
+		{{ if (and (not .IsHome) (ne .Kind "404") (not (in (slice "gift" "payments") $section))) }} / 
+			{{ $sectionPage := cond (eq $section "") . .CurrentSection }}
+
+			{{ if eq $section "timeline" }}
+				{{ range site.Sections }}
+					{{ if eq .Page.Title "Journal" }}
+						{{ $sectionPage = .Page }}
+					{{ end }}
+				{{ end }}
+			{{ end }}
+			
+			{{ if eq $section "lyrics" }}
+				{{ range site.Sections }}
+					{{ if eq .Page.Title "Lyrics" }}
+						{{ $sectionPage = .Page }}
+					{{ end }}
+				{{ end }}
+			{{ end }}
+			
+			<a href="{{ with $sectionPage }}{{ .RelPermalink }}{{ end }}">{{ with $sectionPage }}{{ .Title }}{{ end }}</a>
+		{{- end }}
+	</h2>
+	<search>
+		<link href="/pagefind/pagefind-component-ui.css" rel="stylesheet">
+		<script src="/pagefind/pagefind-component-ui.js" type="module"></script>
+		
+		<pagefind-modal-trigger></pagefind-modal-trigger>
+		<pagefind-modal></pagefind-modal>
+	</search>
+</header>
+
+<content>
+{{ block "main" . }}{{ end }}
+</content>
+
+<footer>
+{{- if or (eq $section "timeline") (and .IsPage .Date) -}}
+	{{- partial "timeline-footer.html" . -}}
+{{- end }}
+
+{{- .Render "footer" -}}
+</footer>
+
+	<script src="https://pkg.rosano.ca/gazette/master/main.js" data-gazette></script>
+{{ if and (eq hugo.Environment "production") site.Params._showGazette (ne $section "occasion") -}}
+{{- end -}}
+
+{{- .Scratch.Delete "kSemanticSection" -}}
+
+</body>
+</html>
