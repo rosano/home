@@ -65,6 +65,11 @@
 
 {{- $Content | safeHTML -}}
 
+<!-- PLAYLIST -->
+{{ with resources.Get (path.Join .Page.File.Dir .Slug "playlist.md") }}
+	{{ .Content | markdownify }}
+{{ end }}
+
 <!-- CHAPTERS -->
 {{- if .Params.chapters -}}
 	{{ with resources.Get (path.Join .Page.File.Dir .Slug "chapters.txt") }}
@@ -72,6 +77,13 @@
 		<p>{{ .Content | markdownify }}</p>
 	{{ end }}
 {{- end -}}
+
+<!-- SKETCHES -->
+{{ with resources.Get (path.Join .Page.File.Dir .Slug "sketches.md") }}
+	<h3 id="sketches">Musical sketches</h3>
+	{{ .Content | markdownify }}
+	<p>Also available on <a href="https://rosano.bandcamp.com/album/strolling-sketches">Bandcamp</a></p>
+{{ end }}
 
 <!-- EXTENDED -->
 {{- with .Params.extended -}}

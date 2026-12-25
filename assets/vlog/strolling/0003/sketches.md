@@ -1,0 +1,2 @@
+<iframe style="border: 0; width: 100%; height: 42px;" src="https://bandcamp.com/EmbeddedPlayer/album=2112287361/size=small/bgcol=333333/linkcol=fe7eaf/artwork=none/track=3803354187/transparent=true/" seamless></iframe>
+<iframe style="border: 0; width: 100%; height: 42px;" src="https://bandcamp.com/EmbeddedPlayer/album=2112287361/size=small/bgcol=333333/linkcol=fe7eaf/artwork=none/track=782488855/transparent=true/" seamless></iframe>
