@@ -10,6 +10,7 @@ tiktok_id: "7655210167432252693"
 threads_id: DZ_4XNoD0nU
 linkedin_id: ugcPost:7475791025094033408
 date: 2026-06-25T06:06:00.483Z
+around: 2024-09-27T06:00:00.000Z
 title: chopin military polonaise
 summary: Reaching out to my younger self to say "it happened".
 slug: mqt2ywbj

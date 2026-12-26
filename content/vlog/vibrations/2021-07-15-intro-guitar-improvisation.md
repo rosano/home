@@ -10,4 +10,4 @@ youtube_id: fYOrrzkXbdQ
 images:
   - https://static.rosano.ca/roco-video/vibrations/kr4ncuao/mobile.jpg
 ---
-from Tiny concert for a friend https://utopia.rosano.ca/tiny-concert-for-a-friend
+

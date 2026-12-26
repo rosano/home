@@ -10,6 +10,7 @@ duration: 3:23
 seconds: 202
 mastodon_id: "116735790452755086"
 date: 2026-06-12T06:55:17.786Z
+around: 2024-09-27T06:00:00.000Z
 title: bach prelude & fugue no. 2 in c minor
 summary: Prelude as engine, fugue as debate.
 slug: mqajvgxz

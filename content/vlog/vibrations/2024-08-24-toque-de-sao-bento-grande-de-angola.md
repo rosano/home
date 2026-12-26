@@ -6,6 +6,7 @@ duration: 2:45
 series:
   - Capoeira de Besouro
 lyrics: pinheiro-besouro/toque-de-sao-bento-grande-de-angola
+around: 2023-05-04T12:00:00.000Z
 title: toque de São Bento Grande de Angola
 summary: "\"The scale of justice\r
 

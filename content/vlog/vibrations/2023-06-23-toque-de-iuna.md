@@ -9,6 +9,7 @@ date: 2023-06-23T14:34:07Z
 duration: 4:43
 series:
   - Capoeira de Besouro
+around: 2023-05-01T12:00:00.000Z
 title: Toque de Iúna
 slug: lj8o6z8w
 youtube_id: 2rtd9aMk0mQ

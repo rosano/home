@@ -10,6 +10,7 @@ linkedid_id: ugcPost:7459513550303182848
 duration: 0:29
 seconds: 28
 date: 2026-05-11T08:04:59.346Z
+around: 2020-02-17T14:25:22.865Z
 title: printing press, Mexico City
 summary: the mechanics of augmenting human thought
 slug: mp0vhkrw

@@ -8,6 +8,7 @@ instagram_id: DO5pNQuggPF
 threads_id: DO5ogF_D6mN
 date: 2025-09-22T08:33:33Z
 duration: 1:01
+around: 2018-06-20T10:14:48.171Z
 title: public space in Berlin
 summary: Street sofas… Why not?
 slug: mfuyx0hj
@@ -18,3 +19,9 @@ images:
 The first time I visited Berlin, the area I stayed in gave me this feeling of calm and coziness such that I'd want to come back. I see more layers now after spending time in other neighbourhoods, but nice to connect with an old feeling by revisiting this moment.
 
 My time there definitely gave me an appreciation for public spaces, as they aren't so common in other places I've visited. And yeah, public sofas… Why not?
+
+---
+
+During my personal travels between 2018 to 2020, I recorded one minute of ambient sound in various places to practice being still and appreciating what's around me, especially the so-called 'noise' which, although often ignored, can be quite rich when paying closer attention. The photos are just for fun and not necessary.
+
+Full collection at https://rosano.ca/aural
