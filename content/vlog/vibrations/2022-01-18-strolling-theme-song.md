@@ -7,7 +7,9 @@ series:
 title: Strolling Theme Song
 slug: lc1yc988
 youtube_id: k-wTsipUQRk
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lc1yc988/mobile.jpg
 ---
-[Trailer](https://strolling.rosano.ca/0000)
+[Trailer](https://strolling.rosano.ca/0000).
 
-[Buy this album on Bandcamp](https://rosano.bandcamp.com/album/strolling-sketches)
+[Buy this album on Bandcamp](https://rosano.bandcamp.com/album/strolling-sketches).

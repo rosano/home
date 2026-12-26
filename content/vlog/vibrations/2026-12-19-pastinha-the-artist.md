@@ -13,5 +13,7 @@ facebook_id: "1186928523932651"
 tags:
   - in Portuguese
   - capoeira
+images:
+  - https://static.rosano.ca/roco-video/vibrations/mxups1x2/mobile.jpg
 ---
 

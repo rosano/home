@@ -7,5 +7,7 @@ title: resonance
 summary: finding reverberations
 slug: lq9blk88
 youtube_id: s0notRbTxjA
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lq9blk88/mobile.jpg
 ---
 

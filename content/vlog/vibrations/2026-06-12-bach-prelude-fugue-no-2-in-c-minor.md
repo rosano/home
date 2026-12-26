@@ -15,6 +15,8 @@ summary: Prelude as engine, fugue as debate.
 slug: mqajvgxz
 youtube_id: xlSlK1dk-aA
 facebook_id: "1693856668205728"
+images:
+  - https://static.rosano.ca/roco-video/vibrations/mqajvgxz/mobile.jpg
 ---
 Since 2023 I've been recording piano music from my past. This is one I've admired for years but never learned to play.
 

@@ -7,6 +7,8 @@ duration: 4:43
 title: You've got a friend
 slug: lhk4nrrh
 youtube_id: nYCo6w9lJTs
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lhk4nrrh/mobile.jpg
 ---
 this song is a beautiful and timeless message, reflects what i try to embody in friendship. sharing my musical take ❤️☀️✨
 

@@ -14,5 +14,7 @@ youtube_id: h3b5Sxa47s0
 facebook_id: "390390164010804"
 tags:
   - in Portuguese
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lcvwxuyw/mobile.jpg
 ---
 https://rosano.ca/seeds

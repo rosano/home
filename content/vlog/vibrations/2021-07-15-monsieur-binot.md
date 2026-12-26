@@ -10,5 +10,7 @@ slug: la3o9p08
 youtube_id: W6RP8QcjNjU
 tags:
   - in Portuguese
+images:
+  - https://static.rosano.ca/roco-video/vibrations/la3o9p08/mobile.jpg
 ---
 from Tiny concert for a friend https://utopia.rosano.ca/tiny-concert-for-a-friend

@@ -12,6 +12,8 @@ with:
   - Kaixi Yang
 tags:
   - in Portuguese
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lac8mrw8/mobile.jpg
 ---
 music should be fun… https://kaixiyang.com
 

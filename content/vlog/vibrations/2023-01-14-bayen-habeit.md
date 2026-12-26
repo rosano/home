@@ -9,5 +9,7 @@ slug: lcvwpabs
 youtube_id: 97Al7uBx_E8
 tags:
   - in Arabic
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lcvwpabs/mobile.jpg
 ---
 https://rosano.ca/seeds

@@ -6,5 +6,7 @@ duration: 2:35
 title: hello there old friend…
 slug: ljofhbow
 youtube_id: fe5JeGCcGjs
+images:
+  - https://static.rosano.ca/roco-video/vibrations/ljofhbow/mobile.jpg
 ---
 i tried playing some prokofiev after a long piano hiatus.

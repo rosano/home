@@ -7,7 +7,9 @@ series:
 title: original instrument
 slug: lc1ywnso
 youtube_id: FFt5eAOaBPQ
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lc1ywnso/mobile.jpg
 ---
-Music based on my conversation with [Elena Stoodley](https://strolling.rosano.ca/0003)
+Music based on my conversation with [Elena Stoodley](https://strolling.rosano.ca/0003).
 
-[Buy this album on Bandcamp](https://rosano.bandcamp.com/album/strolling-sketches)
+[Buy this album on Bandcamp](https://rosano.bandcamp.com/album/strolling-sketches).

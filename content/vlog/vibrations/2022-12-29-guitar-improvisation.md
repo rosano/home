@@ -4,5 +4,7 @@ duration: 1:12
 title: guitar improvisation
 slug: lc9pdadc
 youtube_id: alMt94DxNgE
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lc9pdadc/mobile.jpg
 ---
 

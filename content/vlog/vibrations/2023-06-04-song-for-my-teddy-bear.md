@@ -7,5 +7,7 @@ lyrics: teddy-bear/song-for-my-teddy-bear
 title: song for my teddy bear
 slug: lih2yl7p
 youtube_id: CwejprBUwlk
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lih2yl7p/mobile.jpg
 ---
 

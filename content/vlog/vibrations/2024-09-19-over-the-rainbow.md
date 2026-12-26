@@ -12,5 +12,7 @@ summary: crunchy chords
 slug: m18yg9y7
 youtube_id: RevGogovWQo
 facebook_id: "10230302006688121"
+images:
+  - https://static.rosano.ca/roco-video/vibrations/m18yg9y7/mobile.jpg
 ---
 

@@ -9,5 +9,7 @@ slug: lcvwu4pk
 youtube_id: _IUhK_CekmI
 tags:
   - in Portuguese
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lcvwu4pk/mobile.jpg
 ---
 https://rosano.ca/seeds

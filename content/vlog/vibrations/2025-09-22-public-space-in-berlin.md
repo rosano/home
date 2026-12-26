@@ -12,6 +12,8 @@ title: public space in Berlin
 summary: Street sofas… Why not?
 slug: mfuyx0hj
 youtube_id: rF6UbeYuPj8
+images:
+  - https://static.rosano.ca/roco-video/vibrations/mfuyx0hj/mobile.jpg
 ---
 The first time I visited Berlin, the area I stayed in gave me this feeling of calm and coziness such that I'd want to come back. I see more layers now after spending time in other neighbourhoods, but nice to connect with an old feeling by revisiting this moment.
 

@@ -12,5 +12,7 @@ slug: lcvww6s8
 youtube_id: DgB4R4aT0A8
 tags:
   - in Portuguese
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lcvww6s8/mobile.jpg
 ---
 https://rosano.ca/seeds

@@ -5,6 +5,8 @@ duration: 48:48
 title: piano and drums freakout
 slug: h8zto5c0
 youtube_id: EqxYE_pQHZ8
+images:
+  - https://static.rosano.ca/roco-video/vibrations/h8zto5c0/mobile.jpg
 ---
 Go forth, have courage
 

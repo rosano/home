@@ -8,5 +8,7 @@ slug: l35me6g8
 youtube_id: YBa1piiWkBU
 with:
   - Travis Broussard
+images:
+  - https://static.rosano.ca/roco-video/vibrations/l35me6g8/mobile.jpg
 ---
 https://strolling.rosano.ca/0043

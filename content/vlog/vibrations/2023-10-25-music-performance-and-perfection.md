@@ -11,5 +11,7 @@ youtube_id: CzJ4Slp0PYE
 with:
   - me
 authorFocus: true
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lo5zuiqa/mobile.jpg
 ---
 notes to myself that perhaps i wish i heard years prior

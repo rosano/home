@@ -10,5 +10,7 @@ slug: la3o5tcg
 youtube_id: 7DDjSDCJHsU
 tags:
   - in Portuguese
+images:
+  - https://static.rosano.ca/roco-video/vibrations/la3o5tcg/mobile.jpg
 ---
 from Tiny concert for a friend https://utopia.rosano.ca/tiny-concert-for-a-friend

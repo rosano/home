@@ -8,6 +8,8 @@ youtube_id: 8ow-i6RYq2M
 tags:
   - in Portuguese
   - capoeira
+images:
+  - https://static.rosano.ca/roco-video/vibrations/l965d434/mobile.jpg
 ---
 music by paulo cesar pinheiro
 

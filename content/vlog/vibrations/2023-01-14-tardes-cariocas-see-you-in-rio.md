@@ -9,5 +9,7 @@ slug: lcvwr020
 youtube_id: fZGwCPJYr70
 tags:
   - in Portuguese
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lcvwr020/mobile.jpg
 ---
 https://rosano.ca/seeds

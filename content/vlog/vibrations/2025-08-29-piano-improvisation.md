@@ -11,5 +11,7 @@ title: piano improvisation
 summary: enjoying simple percussive piano textures
 slug: mewm2a6n
 youtube_id: pbbuAFjxKCU
+images:
+  - https://static.rosano.ca/roco-video/vibrations/mewm2a6n/mobile.jpg
 ---
 

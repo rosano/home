@@ -7,5 +7,7 @@ title: strolling theme
 summary: composed this in 2022, still fun to play
 slug: lo365jtf
 youtube_id: 7_FoXiSvdtk
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lo365jtf/mobile.jpg
 ---
 

@@ -7,5 +7,7 @@ slug: knn4adc0
 youtube_id: vPLO6soeal0
 tags:
   - in Portuguese
+images:
+  - https://static.rosano.ca/roco-video/vibrations/knn4adc0/mobile.jpg
 ---
 

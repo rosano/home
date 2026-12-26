@@ -9,5 +9,7 @@ summary: Experimenting with visual guides for piano music.
 slug: lwud7rr9
 youtube_id: ojubacLPywk
 facebook_id: "981540679832951"
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lwud7rr9/mobile.jpg
 ---
 hoping to help the ears hear in more detail. i used to play this when i was younger and revisited it last year.

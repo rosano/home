@@ -6,7 +6,9 @@ series:
 title: sacred twerk
 slug: lc1z0gdc
 youtube_id: lZzmGr0hpuk
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lc1z0gdc/mobile.jpg
 ---
-Music based on my conversation with [Elena Stoodley](https://strolling.rosano.ca/0003)
+Music based on my conversation with [Elena Stoodley](https://strolling.rosano.ca/0003).
 
-[Buy this album on Bandcamp](https://rosano.bandcamp.com/album/strolling-sketches)
+[Buy this album on Bandcamp](https://rosano.bandcamp.com/album/strolling-sketches).

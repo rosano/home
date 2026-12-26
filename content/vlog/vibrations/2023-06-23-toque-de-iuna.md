@@ -15,5 +15,7 @@ youtube_id: 2rtd9aMk0mQ
 tags:
   - in Portuguese
   - capoeira
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lj8o6z8w/mobile.jpg
 ---
 

@@ -19,6 +19,8 @@ facebook_id: "957043270506630"
 tags:
   - in Portuguese
   - capoeira
+images:
+  - https://static.rosano.ca/roco-video/vibrations/mp81970e/mobile.jpg
 ---
 sharing this homework assignment not so much for the content, but the structure that suggests it's possible and even encouraged to do this
 

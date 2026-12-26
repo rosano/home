@@ -15,5 +15,7 @@ summary: Reaching out to my younger self to say "it happened".
 slug: mqt2ywbj
 youtube_id: 93D5rddi_34
 facebook_id: "1562211965632425"
+images:
+  - https://static.rosano.ca/roco-video/vibrations/mqt2ywbj/mobile.jpg
 ---
 As a teenager, I used to love banging this away at the keyboard, but never really managed to play it fluidly. Nice to now experience it with less stress and more control. Like reaching out to my younger self to say "no worries, it worked out fine".

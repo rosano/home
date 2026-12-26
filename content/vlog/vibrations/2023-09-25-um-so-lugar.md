@@ -9,5 +9,7 @@ slug: lmyypy5m
 youtube_id: cEgkAa3OFy4
 tags:
   - in Portuguese
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lmyypy5m/mobile.jpg
 ---
 

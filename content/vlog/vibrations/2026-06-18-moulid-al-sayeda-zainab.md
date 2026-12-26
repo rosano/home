@@ -15,5 +15,7 @@ summary: music and bodies in trance
 slug: mqj8240r
 youtube_id: EGRgezepAoE
 facebook_id: "1164076442570750"
+images:
+  - https://static.rosano.ca/roco-video/vibrations/mqj8240r/mobile.jpg
 ---
 

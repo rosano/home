@@ -6,5 +6,7 @@ slug: l3iy8rhc
 youtube_id: ipQIPfJ4K60
 with:
   - Travis Broussard
+images:
+  - https://static.rosano.ca/roco-video/vibrations/l3iy8rhc/mobile.jpg
 ---
 

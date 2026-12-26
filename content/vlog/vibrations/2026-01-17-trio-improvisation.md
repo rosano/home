@@ -13,5 +13,7 @@ summary: with Jack Rusher (guitar) and Andrey (bass)
 slug: mkhtqytq
 youtube_id: KvWziVTq5Co
 facebook_id: "856030800666248"
+images:
+  - https://static.rosano.ca/roco-video/vibrations/mkhtqytq/mobile.jpg
 ---
 

@@ -7,5 +7,7 @@ series:
 title: outro guitar improvisation
 slug: kr4obkao
 youtube_id: 8nFWPFJKeqo
+images:
+  - https://static.rosano.ca/roco-video/vibrations/kr4obkao/mobile.jpg
 ---
 from Tiny concert for a friend https://utopia.rosano.ca/tiny-concert-for-a-friend

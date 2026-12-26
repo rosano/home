@@ -9,5 +9,7 @@ slug: lcvwbpwg
 youtube_id: Z-mhfpVhcqg
 tags:
   - in Portuguese
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lcvwbpwg/mobile.jpg
 ---
 https://rosano.ca/seeds

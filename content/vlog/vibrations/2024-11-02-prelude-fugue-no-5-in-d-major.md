@@ -11,6 +11,8 @@ title: prelude & fugue no. 5 in d major
 slug: m305fu7c
 youtube_id: lw7OwuG_D4g
 facebook_id: "8561034293980703"
+images:
+  - https://static.rosano.ca/roco-video/vibrations/m305fu7c/mobile.jpg
 ---
 Since 2023 I've been recording piano music from my past. This is one I played in my university audition.
 

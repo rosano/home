@@ -15,6 +15,8 @@ summary: the mechanics of augmenting human thought
 slug: mp0vhkrw
 youtube_id: lwHN3iHHBhY
 facebook_id: "917087181375351"
+images:
+  - https://static.rosano.ca/roco-video/vibrations/mp0vhkrw/mobile.jpg
 ---
 During my personal travels between 2018 to 2020, I recorded one minute of ambient sound in various places to practice being still and appreciating what's around me, especially the so-called 'noise' which, although often ignored, can be quite rich when paying closer attention. The photos are just for fun and not necessary.
 

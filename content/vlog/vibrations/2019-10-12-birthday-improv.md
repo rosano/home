@@ -5,5 +5,7 @@ duration: 0:53
 title: birthday improv
 slug: k17si2o0
 youtube_id: HFQ2YYUd7cY
+images:
+  - https://static.rosano.ca/roco-video/vibrations/k17si2o0/mobile.jpg
 ---
 

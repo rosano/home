@@ -11,5 +11,7 @@ slug: lcvvueg0
 youtube_id: mfeOLwrTrjs
 tags:
   - in Portuguese
+images:
+  - https://static.rosano.ca/roco-video/vibrations/lcvvueg0/mobile.jpg
 ---
 https://rosano.ca/seeds
