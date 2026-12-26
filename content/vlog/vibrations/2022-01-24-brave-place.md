@@ -7,6 +7,6 @@ title: brave place
 slug: lc1ykbco
 youtube_id: jk5rWRprTAI
 ---
-https://strolling.rosano.ca/0001
+Music based on my conversation with [Judy Perly](https://strolling.rosano.ca/0001)
 
-Buy this album on Bandcamp https://rosano.bandcamp.com/album/strolling-sketches
+[Buy this album on Bandcamp](https://rosano.bandcamp.com/album/strolling-sketches)

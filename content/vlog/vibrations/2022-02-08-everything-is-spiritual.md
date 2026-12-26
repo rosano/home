@@ -7,6 +7,6 @@ title: everything is spiritual
 slug: lc1yrd7k
 youtube_id: mhWBvufyvFQ
 ---
-https://strolling.rosano.ca/0002
+Music based on my conversation with [Vivek](https://strolling.rosano.ca/0002)
 
-Buy this album on Bandcamp https://rosano.bandcamp.com/album/strolling-sketches
+[Buy this album on Bandcamp](https://rosano.bandcamp.com/album/strolling-sketches)
