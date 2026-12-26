@@ -334,6 +334,10 @@ footer {
 	}
 }
 
+.single.vlog .post .embed iframe {
+	height: 250px;
+}
+
 .single footer {
 	position: unset;
 	padding-bottom: 10px;
