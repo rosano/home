@@ -7,6 +7,7 @@ tags:
   - Garden
   - Vibrations
 wiki_id: 01fawxskgm53cqvk1afw6hgmay
+series: Tiny concert for a friend
 ---
 I often say that formally studying music "broke my soul into a thousand pieces which I'm slowly putting back together again". It has been a process for me to make more music, feel comfortable with performing and improvising as well as thinking about composition. 
 
