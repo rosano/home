@@ -717,7 +717,7 @@ footer {
 
 /* vlog */
 
-.vlog, .timeline.series {
+.vlog, .timeline.series, .guests {
 	--rh-body-cap: 600px;
 }
 

@@ -1,0 +1,61 @@
+{{ define "main" }}
+
+{{ .Content }}
+
+<div class="STRGuestList">
+	{{ range site.Taxonomies.with }}
+	<a class="STRGuestLink" href="{{ .Page.RelPermalink }}" style="background-image: url('https://static.rosano.ca/strolling/guests/{{ urls.Anchorize (lower .Page.Title) }}.jpg');">
+		<div class="STRGuestLinkName">{{ .Page.Title }}</div>
+	</a>
+	{{ end}}
+</div>
+
+<style>
+.STRGuestList {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+}
+
+.STRGuestLink {
+	margin: 0 20px 20px 0;
+}
+
+@media (max-width: 450px) {
+	
+	.STRGuestLink {
+		margin: 10px;
+	}
+
+}
+
+.STRGuestLink {
+	width: 100px;
+	height: 100px;
+	border-radius: 10px;
+
+	background-position: center;
+	background-size: 125px;
+	text-decoration: none;
+
+	overflow: hidden;
+
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+}
+
+.STRGuestLinkName {
+	padding: 3px;
+	background: rgba(0, 0, 0, 0.75);
+	color: white;
+	text-shadow: 1px 1px 0 black; 
+	font-size: 8pt;
+
+	text-align: center;
+	opacity: 0.7;
+	flex-grow: 0;
+}
+</style>
+
+{{ end }}
