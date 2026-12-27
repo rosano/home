@@ -65,28 +65,30 @@
 
 {{- if (and .Params.around (not $isList)) }}
 	{{ $around := time .Params.around }}
-	{{ $departure := partial "func/departures-closest" $around }}
+	{{ $departure2 := partial "func/departures-closest" $around }}
+	{{ if ne $departure $departure2 }}
 	<small>
 		Recorded 
 
 		<!-- PLACE -->
 		{{ range site.Taxonomies.place }}
-			{{ if eq .Page.LinkTitle $departure.place }}
+			{{ if eq .Page.LinkTitle $departure2.place }}
 				<span>in <a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}</a> / </span>
 			{{ end }}
 		{{ end}}
 
 		<!-- COUNTRY -->
 		{{ range site.Taxonomies.country }}
-			{{ if eq .Page.LinkTitle $departure.country }}
+			{{ if eq .Page.LinkTitle $departure2.country }}
 				<span><a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}</a></span>
 			{{- end -}}
 		{{- end -}}
 
 		<!-- TIMESTAMP -->
-		{{ $t := $around | time.In $departure.timezone }}
+		{{ $t := $around | time.In $departure2.timezone }}
 		around <time datetime="{{ $t.Format "2006-01-02T15:04:05Z07:00" }}">{{- $t.Format "Jan 2006" -}}</time></a>.
 	</small>
+	{{ end }}
 {{- end -}}
 
 <!-- SOURCE -->
