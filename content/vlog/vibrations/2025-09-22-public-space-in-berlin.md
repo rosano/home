@@ -8,11 +8,12 @@ instagram_id: DO5pNQuggPF
 threads_id: DO5ogF_D6mN
 date: 2025-09-22T08:33:33Z
 duration: 1:01
-around: 2018-06-20T10:14:48.171Z
+around: 2018-06-20
 title: public space in Berlin
 summary: Street sofas… Why not?
 slug: mfuyx0hj
 youtube_id: rF6UbeYuPj8
+facebook_id: "1312799687166369"
 images:
   - https://static.rosano.ca/roco-video/vibrations/mfuyx0hj/mobile.jpg
 ---

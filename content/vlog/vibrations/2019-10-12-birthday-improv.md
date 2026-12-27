@@ -1,5 +1,5 @@
 ---
-around: 2019-10-01T12:00:00Z
+around: 2019-10-01
 date: 2019-10-12T12:00:00Z
 duration: 0:53
 title: birthday improv

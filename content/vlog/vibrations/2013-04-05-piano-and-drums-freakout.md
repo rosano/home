@@ -1,5 +1,5 @@
 ---
-around: 2012-11-01T12:00:00Z
+around: 2012-11-01
 date: 2013-04-05T05:14:03Z
 duration: 48:48
 title: piano and drums freakout

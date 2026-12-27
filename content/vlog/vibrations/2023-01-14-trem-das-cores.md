@@ -1,5 +1,6 @@
 ---
 lyrics: seeds/caetano-veloso-trem-das-cores
+around: 2023-01-14
 tiktok_id: "7426289374775627013"
 instagram_id: DBLbQN-iblG
 threads_id: DBLbi8fCjie

@@ -1,5 +1,5 @@
 ---
-around: 2020-08-29T20:25:00Z
+around: 2020-08-29
 date: 2022-02-24T12:00:00Z
 duration: 0:48
 series:

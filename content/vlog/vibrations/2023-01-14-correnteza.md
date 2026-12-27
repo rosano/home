@@ -1,5 +1,6 @@
 ---
 lyrics: seeds/tom-jobim-correnteza
+around: 2023-01-14
 tiktok_id: "7433733704918306053"
 instagram_id: DB_FHqDCKvQ
 date: 2023-01-14T12:15:35Z

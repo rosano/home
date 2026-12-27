@@ -6,7 +6,7 @@ tiktok_id: "7416250509679480069"
 instagram_id: DAFxLJxibGS
 date: 2024-09-19T07:15:39Z
 duration: 1:47
-around: 2023-09-28T12:00:00.000Z
+around: 2023-09-28
 title: over the rainbow
 summary: crunchy chords
 slug: m18yg9y7

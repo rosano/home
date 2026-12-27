@@ -6,7 +6,7 @@ threads_id: DDHDF3eT1nH
 tiktok_id: "7444104709821992247"
 instagram_id: DDHC4zwiFtW
 date: 2024-12-03T08:33:33Z
-around: 2023-05-01T12:00:00.000Z
+around: 2023-05-01
 duration: 3:44
 series:
   - Capoeira de Besouro
@@ -15,6 +15,7 @@ title: toque de Amazonas
 summary: '"There are small birds that kill spiral snakes."'
 slug: m4879q4m
 youtube_id: fRZUy2n5Xt0
+facebook_id: "1546771502633254"
 tags:
   - in Portuguese
   - capoeira

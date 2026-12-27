@@ -1,4 +1,5 @@
 ---
+around: 2023-05-02
 lyrics: chiang-mai-2023/james-taylor-youve-got-a-friend/
 tiktok_id: "7232572257200082181"
 instagram_id: CsJB3LNM3s2

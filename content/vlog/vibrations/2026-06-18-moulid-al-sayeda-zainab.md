@@ -10,7 +10,7 @@ duration: 1:00
 seconds: 60
 mastodon_id: "116770127393350886"
 date: 2026-06-18T08:26:12.325Z
-around: 2019-04-03T01:40:30.229Z
+around: 2019-04-03
 title: moulid, Al Sayeda Zainab
 summary: music and bodies in trance
 slug: mqj8240r

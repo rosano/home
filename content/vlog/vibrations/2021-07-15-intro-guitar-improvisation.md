@@ -1,5 +1,5 @@
 ---
-around: 2021-07-15T08:25:00Z
+around: 2021-07-15
 date: 2021-07-15T12:00:01Z
 duration: 3:23
 series:
