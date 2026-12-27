@@ -67,12 +67,18 @@
 					{{ end }}
 				{{ end }}
 			{{ end }}
-			
+
 			{{ if eq $section "lyrics" }}
 				{{ range site.Sections }}
 					{{ if eq .Page.Title "Lyrics" }}
 						{{ $sectionPage = .Page }}
 					{{ end }}
+				{{ end }}
+			{{ end }}
+
+			{{ if eq .Page.Path "/series/strolling-spotlight" }}
+				{{ with .GetPage "/vlog/strolling" }}
+					{{ $sectionPage = . }}
 				{{ end }}
 			{{ end }}
 			

@@ -55,4 +55,4 @@ Conversations with people I meet along the way.
 }
 </style>
 
-- [Extended](/log/series/strolling-spotlight/)
+- [Extended](/strolling/extended/)

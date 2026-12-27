@@ -717,11 +717,11 @@ footer {
 
 /* vlog */
 
-.vlog {
+.vlog, .timeline.series {
 	--rh-body-cap: 600px;
 }
 
-.vlog .video-list, .lyrics .video-list {
+.vlog .video-list, .lyrics .video-list, .timeline.series .video-list {
 	display: flex;
 	flex-wrap: wrap;
 	align-content: flex-start;
