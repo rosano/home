@@ -56,3 +56,4 @@ Conversations with people I meet along the way.
 </style>
 
 - [Extended](/strolling/extended/)
+- [Guests](/strolling/guests/)
