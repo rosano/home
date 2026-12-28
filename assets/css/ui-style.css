@@ -717,8 +717,12 @@ footer {
 
 /* vlog */
 
-.vlog, .timeline.series, .guests {
+.vlog, .timeline.series {
 	--rh-body-cap: 600px;
+}
+
+.guests {
+	--rh-body-cap: 650px;
 }
 
 .vlog .video-list, .lyrics .video-list, .timeline.series .video-list {
