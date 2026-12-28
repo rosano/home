@@ -3,7 +3,7 @@
 {{ .Content }}
 
 <div class="STRGuestList">
-	{{ range site.Taxonomies.with }}
+	{{ range site.Taxonomies.with.Alphabetical }}
 	<a class="STRGuestLink" href="{{ .Page.RelPermalink }}" style="background-image: url('https://static.rosano.ca/strolling/guests/{{ urls.Anchorize (lower .Page.Title) }}.jpg');">
 		<div class="STRGuestLinkName">{{ .Page.Title }}</div>
 	</a>
