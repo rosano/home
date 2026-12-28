@@ -76,7 +76,7 @@
 				{{ end }}
 			{{ end }}
 
-			{{ if eq .Page.Path "/guests" }}
+			{{ if in (slice "/guests" "/series/strolling-spotlight") .Page.Path }}
 				{{ with .GetPage "/vlog/strolling" }}
 					{{ $sectionPage = . }}
 				{{ end }}
