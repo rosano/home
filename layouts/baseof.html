@@ -100,7 +100,9 @@
 
 <footer>
 {{- if or (eq $section "timeline") (and .IsPage .Date) -}}
-	{{- partial "timeline-footer.html" . -}}
+	{{ if ne .Page.Path "/series/strolling-spotlight" }}
+		{{- partial "timeline-footer.html" . -}}
+	{{ end }}
 {{- end }}
 
 {{- .Render "footer" -}}
