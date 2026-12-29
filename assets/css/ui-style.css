@@ -428,16 +428,6 @@ card {
 		p {
 			margin: var(--rh-pad) 0;
 		}
-
-		a {
-			color: var(--rh-c-text-1);
-			text-decoration: underline;
-			border-bottom: none;
-			font-weight: bold;
-			background: var(--rainbow-gradient);
-			-webkit-background-clip: text;
-			-webkit-text-fill-color: transparent;
-		}
 	}
 
 	h1 {
@@ -537,6 +527,16 @@ card {
 			}
 		}
 	}
+}
+
+.home .intro a, .patron-link {
+	color: var(--rh-c-text-1);
+	text-decoration: underline;
+	border-bottom: none;
+	font-weight: bold;
+	background: var(--rainbow-gradient);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
 }
 
 .RCGazette a {
