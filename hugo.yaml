@@ -53,7 +53,7 @@ permalinks:
     lyrics_collection: /lyrics/:slug/
     lyrics_topic: /lyrics/topic/:slug/
     with: /log/with/:slug/
-    scene: /strolling/scene/:slug/
+    scene: /scene/:slug/
 
 services:
   rss:
