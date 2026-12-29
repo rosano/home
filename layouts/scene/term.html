@@ -1,0 +1,32 @@
+{{ define "main" }}
+
+{{ $grouped := dict }}
+
+{{ range .Pages }}
+	{{ $page := . }}
+
+	{{ range .Params.with }}
+		{{ $grouped = merge $grouped (dict . ((default slice (index $grouped .)) | append $page)) }}
+	{{ end }}
+{{ end }}
+
+{{ $names := slice }}
+{{ range $k, $_ := $grouped }}
+  {{ $names = $names | append $k }}
+{{ end }}
+{{ $names = collections.Sort $names }}
+
+{{ range $names }}
+<h3 class="sticky">{{ . }}</h3>
+	<div class="video-list">
+	{{ range (index $grouped .) }}
+		{{ if ne .Section "timeline" }}
+			{{ .Scratch.Set "kScopeList" "true" }}
+		  {{ partial "video-preview" . }}
+			{{ .Scratch.Delete "kScopeList" }}
+		{{ end }}
+	{{ end }}
+	</div>
+{{ end }}
+
+{{ end }}

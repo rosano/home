@@ -30,6 +30,7 @@ taxonomies:
   lyrics_topic: lyrics_topic
   lyrics_theme: lyrics_theme
   with: with
+  scene: scene
 
 permalinks:
   page:
@@ -52,6 +53,7 @@ permalinks:
     lyrics_collection: /lyrics/:slug/
     lyrics_topic: /lyrics/topic/:slug/
     with: /log/with/:slug/
+    scene: /strolling/scene/:slug/
 
 services:
   rss:
