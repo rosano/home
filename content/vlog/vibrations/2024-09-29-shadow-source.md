@@ -15,5 +15,7 @@ tags:
   - capoeira
 images:
   - https://static.rosano.ca/roco-video/vibrations/m1n63wm7/mobile.jpg
+scene:
+  - Capoeira
 ---
 reposting my 'shadow' video from the source angle because i like it, and to share the awesome music i was listening to (mestre acordeon: eu vi lá)

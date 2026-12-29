@@ -21,5 +21,7 @@ tags:
   - capoeira
 images:
   - https://static.rosano.ca/roco-video/vibrations/mqlzlh81/mobile.jpg
+scene:
+  - Capoeira
 ---
 

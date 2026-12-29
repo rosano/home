@@ -11,6 +11,8 @@ tags:
   - capoeira
 images:
   - https://static.rosano.ca/roco-video/vibrations/l965d434/mobile.jpg
+scene:
+  - Capoeira
 ---
 music by paulo cesar pinheiro
 
