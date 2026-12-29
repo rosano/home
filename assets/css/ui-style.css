@@ -725,6 +725,43 @@ footer {
 	--rh-body-cap: 650px;
 }
 
+.guest-list {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+}
+
+.guest-link {
+	--size: 100px;
+	width: var(--size);
+	height: var(--size);
+	border-bottom: 0;
+	border-radius: var(--rh-corner);
+
+	margin: 0 var(--rh-pad) var(--rh-pad) 0;
+
+	background-position: center;
+	background-size: var(--size);
+	text-decoration: none;
+
+	overflow: hidden;
+
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+
+	span {
+		padding: 3px;
+		background: rgba(0, 0, 0, 0.7);
+		color: #eee;
+		text-shadow: 1px 1px 0 black; 
+		font-size: 8pt;
+
+		text-align: center;
+		font-family: Arial;
+	}
+}
+
 .vlog .video-list, .lyrics .video-list, .timeline.series .video-list {
 	display: flex;
 	flex-wrap: wrap;
