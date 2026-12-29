@@ -31,10 +31,18 @@
 
 <!-- WITH -->
 {{- with .GetTerms "with" -}}
-<p><small>With {{ range $index, $element := . -}}
-	{{- if $index }}, {{ end }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>
-{{- end }}.
-</small></p>
+{{- if $isRSS -}}
+	<p><small>With {{ range $index, $element := . -}}
+		{{- if $index }}, {{ end }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>
+	{{- end }}.
+	</small></p>
+{{- else -}}
+	<h3>Guests</h3>
+	{{ range . -}}
+		{{ partial "guest-link" . }}
+	{{- end }}
+{{- end }}
+
 {{- end }}
 
 <!-- CONTENT -->
