@@ -20,6 +20,8 @@
 	{{- $stack = $stack | append (printf `"%s"` .Title) -}}
 {{- else if and .IsPage (eq $section "timeline") -}}
 	{{- $stack = $stack | append (printf `entry for %s` (.Date.Format "Monday, January 2, 2006")) -}}
+{{- else if  and (eq .Kind "term") (eq .Data.Singular "scene") -}}
+	{{- $stack = slice "connected to" .Title -}}
 {{- else -}}
 	{{- $stack = $stack | append .Title -}}
 
