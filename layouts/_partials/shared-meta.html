@@ -9,6 +9,14 @@
 </small>
 {{- end }}
 
+<!-- SCENE -->
+{{- with .GetTerms "scene" -}}
+<small>Connected to: {{ range $index, $element := . -}}
+	{{- if $index }}, {{ end }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>
+{{- end }}.
+</small>
+{{- end }}
+
 <!-- TAGS -->
 {{- with .GetTerms "tags" -}}
 <p>
