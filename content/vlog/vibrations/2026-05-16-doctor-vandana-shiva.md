@@ -21,8 +21,6 @@ tags:
   - capoeira
 images:
   - https://static.rosano.ca/roco-video/vibrations/mp81970e/mobile.jpg
-scene:
-  - Capoeira
 ---
 sharing this homework assignment not so much for the content, but the structure that suggests it's possible and even encouraged to do this
 
