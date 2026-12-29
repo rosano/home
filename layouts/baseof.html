@@ -76,7 +76,7 @@
 				{{ end }}
 			{{ end }}
 
-			{{ if (or (in (slice "/guests" "/series/strolling-spotlight") .Page.Path) (in .Page.Path "/with/")) }}
+			{{ if (or (in (slice "/guests" "/series/strolling-spotlight") .Page.Path) (in .Page.Path "/with/") (in .Page.Path "/scene/")) }}
 				{{ with .GetPage "/vlog/strolling" }}
 					{{ $sectionPage = . }}
 				{{ end }}
