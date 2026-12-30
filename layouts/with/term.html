@@ -7,9 +7,7 @@
 <div class="video-list">
 	{{ range .Pages }}
 		{{ if ne .Section "timeline" }}
-			{{ .Scratch.Set "kScopeList" "true" }}
 		  {{ partial "video-preview" . }}
-			{{ .Scratch.Delete "kScopeList" }}
 		{{ end }}
 	{{ end }}
 </div>
